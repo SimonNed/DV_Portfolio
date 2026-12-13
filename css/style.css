@@ -4,3 +4,15 @@
   border-color: #193232;
   color: #fff;
 }
+
+a.card-button {
+  background-color: #fff;
+  color: #000;
+}
+
+a.card-button:hover,
+a.card-button:focus-visible {
+  background-color: #193232;
+  border-color: #193232;
+  color: #fff;
+}
