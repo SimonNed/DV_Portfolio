@@ -133,88 +133,116 @@
   </main>
       
   <section id="boutme" class="container py-5"></section>
-      <h3 class="container">About me / $ whoami</h3>
+      <h2 class="container">About me / $ whoami</h2>
       <p class="container">I am an aspiring software engineer, fond of operating systems, networking and Linux 
-        I am graduating from from TU Dublin with a BSc in Computing with Software Development. 
-
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellendus adipisci est maxime obcaecati nobis pariatur alias amet placeat autem sunt eligendi porro et, minima architecto non earum, accusamus dicta officia.
+        I am graduating from from TU Dublin with a BSc in Computing with Software Development.
+      </p>
+      <p>
+        I am 
       </p>
 
 
       <!--Finish about me tmrw-->
 
       <section id="project1" class="container py-5">
-    <h2>Python Knowledge</h2>
-      <p>Django project,</p>
+    <h3>Python Knowledge</h3>
+      <p>I have most of my experience in python using Jupyter Notebook, Django, and a personal project accessible 
+        <a href="https://github.com/qwoneK/Minimake">here.</a>
+        I prefer python for personal personal applications such as scripts and shell apps and possess an appreciation for how expansive the Django ecosystem is.
+      </p>
 </section>
 
       <section id="project3" class="container py-5">
-    <h2>C++ Final Year Project</h2>
-      <p>Boost Asio Load Balancer</p>
+    <h3>C++ Final Year Project</h3>
+      <p>Boost Asio Load Balancer, I am currently in the process of making a L4 load balancer 
+        <a href="https://github.com/qwoneK">(Available here at a later date)</a>
+      it is a TCP based proxy load balancer focused on finding ways to reduce P95 tail latency and increase fairness.
+      </p>
 </section>
 
       <section id="project4" class="container py-5">
-    <h2>Linux Homelab</h2>
-      <p>nginx, murmurd</p>
+    <h3>Linux Homelab</h3>
+      <p>My linux homelab is how I like to spend my free time, sometimes in between my time working for college i find 
+        a cool new technology such as unkernel which is a web assembly based linux kernel, whenever I find something like this
+        I am just ithing to test it out at home. I host a variety of such projects such as a Mumble server an nginx proxy server with ability to
+        live stream video games among people with appropriate keys and a nice web UI for larger file transfers between friends. 
+      </p>
 </section>
 
       <section id="project5" class="container py-5">
-    <h2>FreeBSD jails</h2>
-      <p>singleton server</p>
+    <h3>FreeBSD</h3>
+      <p>I have experiment with using FreeBSD as a base for servers and have found it to be a delightful way to host things its Ports Collection and extremely 
+        robust, I personally found jails to be very nice to use considering their easy to work with and robust ways they can interact with networking which I found 
+        to be far easier than the docker solutions I have used and seen.
+      </p>
 </section>
 
       <section id="project6" class="container py-5">
-    <h2>Docker deployments</h2>
-      <p>literally all i make nowadays</p>
+    <h3>Docker deployments</h3>
+      <p>Most of my home lab applications are deployed via docker, it is my preferred way of packaging applications and there are docker image collections
+        which often have prebuilt docker images of the services I may want to host but it is important to ensure they are made for the correct platform architecture.
+        My most used self made docker image produces built server binaries for use by my proxy server image.  
+      </p>
 </section>
 
       <section id="project7" class="container py-5">
-    <h2>TLS</h2>
-      <p>TLS implementation for proxy server(s)</p>
+    <h3>OpenSSL</h3>
+      <p>I use OpenSSL for its TLS implementation which is very nginx friendly for my video streaming application however most other TLS services are handled by my Tailscale Serve.</p>
 </section>
 
       <section id="project8" class="container py-5">
-    <h2>Kubernetes Cluster</h2>
-      <p>Helm, Ansible, Docker</p>
+    <h3>Kubernetes Cluster</h3>
+      <p>I have experimented with Kubernetes over my summer and have found it to be an interesting way to compartmentalise and manage docker containers,
+        especially with consideration of updating them with Helm and running random containers via Ansible playbooks however I find it to be
+        a little too overengineered for the needs of my homelab at the moment.
+      </p>
 </section>
 
 
           <section id="project2" class="container py-5">
-    <h2>C# Work</h2>
-      <p>ASP.net conventional web app which deployed unkernel, attempts of grafting tailscale onto it.</p>
+    <h3>C# Work</h3>
+      <p>Recently I have picked up C# as part of my course and found it to be an extremely enjoyable language to do work in.
+        I have also found the ASP.NET framework to be friendlier than Django in making small personal websites.
+      </p>
 </section>
 
       <section id="project9" class="container py-5">
-    <h2>MudBlazor WASM</h2>
-      <p>most web dev being done on this</p>
+    <h3>MudBlazor WASM</h3>
+      <p>I have completed a project using MudBlazor <a href="https://github.com/SimonNed/AntiqueAncient" >(Available here)</a>
+        and have discovered WebAssembly to be my preferred approach of web developement in the fututre.
+      </p>
       </section>
 
            <section id="project0" class="container py-5">
-    <h2>Remote Access</h2>
-      <p>I take web security rather seriously</p>
+    <h3>Remote Access</h3>
+      <p>All of my homelab applications are accessible only to members of my Tailscale network it is also how I sometimes access 
+      my homelab from my university if I am looking to access code that I do not publicly host.
+      </p>
+      <p>
+        My next personal project will likely be deploying an unkernel image onto my homelab and seeing if I can
+        graft SSH capability onto it in order to be able to control my homelab headless devices via shell from my iPhone.
+      </p>
       </section>
-      <div class="card">
+<div class="container py-4">
+  <h2 class="h4" id="proj">Projects</h2>
+  <ul class="list-group rounded-0">
 
-<div class="container pt-4 pb-5">
-  <p>
-<button class="btn btn-green rounded-0" data-bs-toggle="collapse" data-bs-target="#multiCollapseExample1">First PROJECT</button>
-<button class="btn btn-green rounded-0" data-bs-toggle="collapse" data-bs-target="#multiCollapseExample2">Second PROJ</button>
-<!--thank god for bootstrap website-->
+    <li id="project1" class="list-group-item">
+      <strong>Python</strong>
+      <div>Django web store project, I participated in a team in order to make a a django based e-commerce site where I was particularly responsible for </div>
+    </li>
 
-<!--note to self added more of these forprojects-->
-  </p>
-  <div class="row">
-    <div class="col">
-      <div class="collapse multi-collapse" id="multiCollapseExample1">
-        <div class="card card-body">First content.</div>
-      </div>
-    </div>
-    <div class="col">
-      <div class="collapse multi-collapse" id="multiCollapseExample2">
-        <div class="card card-body">Second content.</div>
-      </div>
-    </div>
-  </div>
+    <li id="project2" class="list-group-item">
+      <strong>C#</strong>
+      <div>ASP.NET web app.</div>
+    </li>
+
+    <li id="project3" class="list-group-item">
+      <strong>C++ Final Year Project</strong>
+      <div>Boost Asio load balancer.</div>
+    </li>
+
+  </ul>
 </div>
 
 <footer id="contact" class="bg-green text-white py-4">
