@@ -138,7 +138,7 @@
         I am graduating from from TU Dublin with a BSc in Computing with Software Development.
       </p>
       <p>
-        I am 
+        
       </p>
 
 
@@ -229,17 +229,49 @@
 
     <li id="project1" class="list-group-item">
       <strong>Python</strong>
-      <div>Django web store project, I participated in a team in order to make a a django based e-commerce site where I was particularly responsible for </div>
+      <div>
+        <p>Django web store project, I participated in a team in order to make a a Django based e-commerce site where I was particularly responsible for
+        implementing the accounts system and the protected views system that ensured the appropriate content was displayed per user without making or generating excessive HTML templates.
+        </p>
+      </div>
     </li>
 
     <li id="project2" class="list-group-item">
       <strong>C#</strong>
-      <div>ASP.NET web app.</div>
+      <div>
+        <p>One of my more recent projects, it was a higher lower style WebAssembly based app
+           where I queried the Europeanna Art API to receive a JSON payload with an image link and a year.
+        </p>
+        <p>After which the user would be prompted to guess is the art depicted in the image is was made before or after another depiction of art to the left 
+          of the image.
+        <p>
+          This made me reflect upon intelligent and efficient API use because I queries every single imae per a "cycle" of whether or not a user 
+          guessed correctly, this expoed to me the blazing speed of WebAssembly over the speed of the API because of networking limitations.
+           If I were to remake this website I would likely
+          change my approach in implementing everything.
+        </p>
+        <p>
+          The biggest change would be in making a queue service for the application which could give the user an instant response and render of the image from
+          from the API by asking for many images that would fetch more when the queue would approach exhaustion.
+           I would also rework its score tracking system via some form of cookie system.
+        </p>  
+        </p>
+      </div>
     </li>
 
     <li id="project3" class="list-group-item">
       <strong>C++ Final Year Project</strong>
-      <div>Boost Asio load balancer.</div>
+      <div>
+        <p>I am also in the process of making a TCP Proxy L4 Load Balancer in C++ using the Boost Asio library. I chose Asio as my library of choice
+          mostly out of habits as I believe when learning a new language the best way to get to know it is to make something that writes to a file and then
+          make something else that uses a socket and I have found C++ to make you consider things about sockets and bytestreams that I never have during my
+          time with Python and Java.
+        <p>
+          With the networking library decided after reading about META's Katran Load Balancer I found out about the world of interesting things there are in
+          networking and also how out of my depth I was in trying to imitate Katran. So I took a step back and decided to try and answer some basic questions 
+          in regards to load balancing myself before undertaking something outside of my depth.
+        </p>
+      </div>
     </li>
 
   </ul>
