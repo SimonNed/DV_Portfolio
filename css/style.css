@@ -16,3 +16,18 @@ a.card-button:focus-visible {
   border-color: #193232;
   color: #fff;
 }
+.bg-green {
+  background-color: #193232;
+}
+
+.btn.btn-green {
+  background-color: #193232;
+  border-color: #193232;
+  color: #fff;
+}
+
+.btn.btn-green:hover {
+  background-color: #2b5555;
+  border-color: #2b5555;
+  color: #fff;
+}
