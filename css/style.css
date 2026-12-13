@@ -1,0 +1,6 @@
+.btn:hover,
+.list-group-item-action:hover {
+  background-color: #193232;
+  border-color: #193232;
+  color: #fff;
+}
